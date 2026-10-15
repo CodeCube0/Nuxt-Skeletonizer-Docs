@@ -1,0 +1,1 @@
+import{r as s}from"./C-_OmIEv.js";import t from"./Bo3mm-JN.js";import{M as e,o as a,f as p,w as c,l as n}from"./CpAEXTKB.js";import"./BN_7HF1G.js";const d={__name:"ProseTip",setup(i){const o=e();return(r,f)=>(a(),p(t,{color:"success",icon:n(o).ui.icons.tip},{default:c(()=>[s(r.$slots,"default",{mdcUnwrap:"p"})]),_:3},8,["icon"]))}};export{d as default};
